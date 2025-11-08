@@ -20,12 +20,17 @@ PRODUCT_PACKAGES += \
     init.vendor.st21nfc.rc \
     init.oem.fingerprint2.sh
 
+# Keylayout
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
+
 # NFC
 TARGET_USES_ST_NFC := true
 
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
+    LineageSdkResDevice \
     LineageSystemUIResDevice \
     SettingsResDevice \
     SystemUIResDevice
